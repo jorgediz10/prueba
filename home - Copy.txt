@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+  <script src="index.js" defer></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="gameContainer">
+    <canvas id="myCanvas" width="750" height="800">hello</canvas>
+
+    <div class="displays">
+        <p id="alerts"></p>
+        <p id="goldDis"></p>
+        <p id="playerStatDis"></p>
+    </div>
+    <div id="buttonMenu">
+        <button id="healthUp" onclick="upgradeStats('healthPoints')">upgrade health</button>
+        <button id="attackUp" onclick="upgradeStats('attack')">upgrade damage</button>
+        <button id="defenceUp" onclick="upgradeStats('defence')">upgrade defence</button>
+        <button id="maxHealthUp" onclick="upgradeStats('maxHealth')">upgrade max health</button>
+
+    </div>
+</div>
+</body>
+</html>

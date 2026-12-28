@@ -1,0 +1,149 @@
+
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: radial-gradient(#514132, #1c1712);
+    color: #f5dfad;
+    font-family: Georgia, serif;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* MAIN GAME CONTAINER */
+
+.gameContainer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+
+    padding: 25px;
+    background: #35271c;
+    border: 5px solid #a77b3e;
+    border-radius: 12px;
+
+    box-shadow: 0 10px 30px #000;
+}
+
+/* CANVAS */
+
+#myCanvas {
+    display: block;
+    border: 5px solid #c49a55;
+    border-radius: 5px;
+    image-rendering: pixelated;
+    box-shadow: 0 0 15px #000;
+}
+
+/* SIDE PANEL */
+
+.displays,
+#buttonMenu {
+    width: 230px;
+    padding: 18px;
+
+    background: linear-gradient(#59432e, #382719);
+    border: 3px solid #b58a4b;
+    border-radius: 8px;
+
+    box-shadow: inset 0 0 12px #24180e;
+}
+
+/* STATS */
+
+.displays {
+    min-height: 150px;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.displays p {
+    margin: 10px 0;
+    font-size: 17px;
+    line-height: 1.5;
+}
+
+/* GOLD */
+
+#goldDis {
+    color: #ffda63;
+    font-weight: bold;
+    font-size: 19px;
+}
+
+/* ALERTS */
+
+#alerts {
+    color: #ff7777;
+    font-weight: bold;
+}
+
+/* SHOP */
+
+#buttonMenu {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+    text-align: center;
+}
+
+#buttonMenu p {
+    margin: 5px 0;
+    padding-bottom: 10px;
+
+    color: #ffd780;
+    font-size: 17px;
+    font-weight: bold;
+
+    border-bottom: 2px solid #a77b3e;
+}
+
+/* MEDIEVAL BUTTONS */
+
+button {
+    position: relative;
+    padding: 12px 8px;
+
+    background: linear-gradient(#997044, #634323);
+    color: #ffe7b5;
+
+    border: 3px solid #c49a55;
+    border-radius: 6px;
+
+    font-family: Georgia, serif;
+    font-size: 16px;
+    font-weight: bold;
+    text-shadow: 1px 1px #38200e;
+
+    cursor: pointer;
+
+    box-shadow: 0 4px 0 #302013;
+    transition: 0.15s;
+}
+
+button:hover {
+    background: linear-gradient(#c29451, #89602e);
+    border-color: #ffe0a0;
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 0 #302013;
+}
+
+button:active {
+    transform: translateY(3px);
+    box-shadow: 0 1px 0 #302013;
+}
+
+/* HIDE SHOP MENU INITIALLY */
+
+#buttonMenu {
+    visibility: hidden;
+}
